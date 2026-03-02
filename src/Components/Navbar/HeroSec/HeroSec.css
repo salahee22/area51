@@ -1,0 +1,119 @@
+
+
+.section {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  font-family: Orbitron, sans-serif;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  margin: 0 0 40px 0;
+  color: white;
+}
+
+.qst {
+  background: #050505;   
+  color: white;
+}
+
+.evidence{
+  background: linear-gradient(180deg, rgba(5, 5, 5, 0.8) 0%, rgba(10, 10, 30, 0.8) 100%);
+  color: white;
+}
+
+
+.choix {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.choix button {
+  padding: 14px 30px;
+  border: 1px solid #333;
+  background: #111;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: Inter, sans-serif;
+  font-size: 1rem;
+  border-radius: 4px;
+}
+
+.choix button:hover {
+  background: #00ff9c;
+  color: black;
+  border-color: #00ff9c;
+}
+
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 260px;
+  padding: 30px;
+  background: #0b0b0b;
+  border: 1px solid #222;
+  transition: 0.3s;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #00ff9c;
+}
+
+.cardIcon {
+  font-size: 3rem;
+}
+
+.card-titre {
+  font-family: Inter, sans-serif;
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 60px 20px;
+  }
+  
+
+  .section h2 {
+    font-size: 1.8rem;
+  }
+
+  .choix {
+    gap: 10px;
+  }
+
+  .choix button {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+
+  .card {
+    width: 200px;
+    padding: 20px;
+  }
+}
+
+
+
+
+
+/*
+
+*/

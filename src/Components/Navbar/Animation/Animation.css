@@ -1,0 +1,92 @@
+@keyframes floatUFO { /*fait bouger l'ovni de gauche à droite*/
+  0% {
+    left: -100px;
+    top: 10%;
+  }
+  50% {
+    top: 8%;
+  }
+  100% {
+    left: 100vw;
+    top: 15%;
+  }
+}
+
+@keyframes beamPulse {/*fait pulser le rayon lumineux*/
+  0% {
+    opacity: 0.3;
+    height: 100px;
+  }
+  50% {
+    opacity: 0.8;
+    height: 200px;
+  }
+  100% {
+    opacity: 0.3;
+    height: 100px;
+  }
+}
+
+@keyframes glow { /*fait briller l'ovni*/
+  0%, 100% {
+    box-shadow: 0 0 10px #00ff9c, 0 0 20px #00ff9c;
+  }
+  50% {
+    box-shadow: 0 0 20px #00ff9c, 0 0 40px #00ff9c, 0 0 60px #00ff9c;
+  }
+}
+
+.ufo-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.ufo {
+  position: absolute;
+  left: -100px;
+  top: 10%;
+  width: 80px;
+  height: 40px;
+  animation: floatUFO 20s infinite linear;
+}
+
+.ufo-body {
+  position: relative;
+  width: 80px;
+  height: 30px;
+  background: linear-gradient(135deg, #1a1a1a 0%, #333333 50%, #1a1a1a 100%);
+  border-radius: 50%;
+  border: 2px solid #00ff9c;
+  box-shadow: 0 0 15px #00ff9c;
+  animation: glow 2s ease-in-out infinite;
+}
+
+.ufo-light {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: radial-gradient(circle, #00ff9c, transparent);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 20px #00ff9c;
+}
+
+.ufo-beam {
+  position: absolute;
+  width: 30px;
+  height: 150px;
+  background: linear-gradient(to bottom, rgba(0, 255, 156, 0.4), transparent);
+  left: 25px;
+  top: 30px;
+  clip-path: polygon(20% 0%, 80% 0%, 100% 100%, 0% 100%);
+  animation: beamPulse 1.5s ease-in-out infinite;
+  box-shadow: inset 0 0 10px rgba(0, 255, 156, 0.3);
+}

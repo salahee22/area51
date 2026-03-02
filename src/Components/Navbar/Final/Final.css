@@ -1,0 +1,295 @@
+
+
+
+.newsletter-section {
+  padding: 100px 20px;
+  background: linear-gradient(180deg, rgba(10, 10, 30, 0.8) 0%, rgba(5, 5, 15, 0.8) 100%);
+  position: relative;
+  z-index: 2;
+}
+
+.newsletter-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.newsletter-title {
+  font-family: Orbitron, sans-serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, #00ccff 0%, #00ff9c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.newsletter-subtitle {
+  text-align: center;
+  color: #888;
+  font-size: 1.1rem;
+  margin-bottom: 60px;
+}
+
+.newsletter-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  margin-bottom: 60px;
+  background: rgba(20, 20, 40, 0.6);
+  border: 2px solid rgba(0, 255, 156, 0.2);
+  border-radius: 12px;
+  padding: 40px;
+  transition: all 0.3s ease;
+}
+
+.newsletter-content:hover {
+  border-color: rgba(0, 255, 156, 0.5);
+  box-shadow: 0 0 30px rgba(0, 255, 156, 0.15);
+}
+
+.newsletter-text h3 {
+  font-size: 1.8rem;
+  color: #00ff9c;
+  margin: 0 0 25px 0;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(0, 255, 156, 0.3);
+}
+
+.benefits-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ddd;
+  font-size: 1rem;
+  line-height: 1.5;
+  padding: 10px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.benefit-item:hover {
+  background: rgba(0, 255, 156, 0.05);
+  padding-left: 15px;
+}
+
+.check-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: linear-gradient(135deg, #00ff9c, #00ccff);
+  color: #050505;
+  border-radius: 50%;
+  font-weight: 700;
+  flex-shrink: 0;
+  font-size: 0.8rem;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.newsletter-form h3 {
+  font-size: 1.8rem;
+  color: white;
+  margin: 0;
+  font-weight: 700;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.email-input {
+  padding: 14px 16px;
+  background: rgba(10, 10, 20, 0.5);
+  border: 2px solid rgba(0, 255, 156, 0.2);
+  border-radius: 6px;
+  color: white;
+  font-size: 1rem;
+  font-family: Inter, sans-serif;
+  transition: all 0.3s ease;
+}
+
+.email-input:focus {
+  outline: none;
+  border-color: rgba(0, 255, 156, 0.6);
+  background: rgba(10, 10, 25, 0.7);
+  box-shadow: 0 0 20px rgba(0, 255, 156, 0.15);
+}
+
+.email-input::placeholder {
+  color: #666;
+}
+
+.email-input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+
+
+
+.subscribe-btn {
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #00ff9c, #00ccff);
+  border: none;
+  border-radius: 6px;
+  color: #050505;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: Orbitron, sans-serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+
+
+
+
+.arrow {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.subscribe-btn:hover .arrow {
+  transform: translateX(5px);
+}
+
+
+
+
+.privacy-notice {
+  font-size: 0.85rem;
+  color: #888;
+  text-align: center;
+  margin: 0;
+  line-height: 1.5;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1024px) {
+  .newsletter-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .newsletter-title {
+    font-size: 2rem;
+  }
+
+  .newsletter-section {
+    padding: 60px 20px;
+  }
+
+  .newsletter-content {
+    grid-template-columns: 1fr;
+    padding: 25px;
+  }
+
+  .newsletter-text h3,
+  .newsletter-form h3 {
+    font-size: 1.4rem;
+  }
+
+  .newsletter-stats {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .benefit-item {
+    font-size: 0.95rem;
+  }
+
+  .email-input,
+  .subscribe-btn {
+    font-size: 0.95rem;
+  }
+}
+
+
+
+.final {
+  background: black;
+  padding: 140px 20px;
+  text-align: center;
+}
+
+.final h2 {
+  font-size: 2.2rem;
+  font-family: Orbitron, sans-serif;
+  margin: 0 0 20px 0;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.final p {
+  font-family: Inter, sans-serif;
+  font-size: 1.1rem;
+  margin: 0 0 30px 0;
+  color: #aaa;
+}
+
+
+
+
+@media (max-width: 768px) {
+  .final {
+    padding: 80px 20px;
+  }
+
+  .final h2 {
+    font-size: 1.8rem;
+  }
+
+  .final p {
+    font-size: 1rem;
+  }
+
+  
+}

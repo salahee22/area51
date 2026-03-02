@@ -1,0 +1,79 @@
+.herosec {
+  height: 100vh;
+  background: url('zone.jpg') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.herosec::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.hero-contenu {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.hero-contenu h1 {
+  font-family: Orbitron, sans-serif;
+  font-size: 3rem;
+  letter-spacing: 2px;
+  margin: 0 0 16px 0;
+  color: white;
+}
+
+.hero-contenu p {
+  font-family: Inter, sans-serif;
+  font-size: 1.2rem;
+  margin: 0 0 30px 0;
+  color: #ddd;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 26px;
+  border: 1px solid #00ff9c;
+  background: transparent;
+  color: #00ff9c;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: Inter, sans-serif;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  background: #00ff9c;
+  color: black;
+}
+
+@media (max-width: 768px) {
+  .hero-contenu h1 {
+    font-size: 2rem;
+  }
+
+  .hero-contenu p {
+    font-size: 1rem;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
+.herosec::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 200px;
+  background: linear-gradient(to bottom, transparent, #050510);
+  z-index: 2;
+}
